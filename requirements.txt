@@ -1,0 +1,3 @@
+pyusb
+matplotlib
+PyQt5
