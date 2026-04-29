@@ -25,3 +25,4 @@ Tested with:
 multicomp pro,MP720106,2233003,V4.0.0
 # BodePlot-MP720106
 # BodePlot-MP720106
+# BodePlot-MP720106
